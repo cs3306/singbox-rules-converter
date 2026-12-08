@@ -3,15 +3,15 @@
   "rules": [
     {
       "domain_suffix": [
-        "stripe.events",
-        "stripe.com",
-        "stripe.global",
-        "link.com",
-        "stripeassets.com",
-        "stripe.dev",
         "stripe.network",
-        "stripecdn.com",
-        "stripe-terminal-local-reader.net"
+        "stripe-terminal-local-reader.net",
+        "stripe.global",
+        "stripe.dev",
+        "stripe.com",
+        "stripe.events",
+        "stripeassets.com",
+        "link.com",
+        "stripecdn.com"
       ]
     }
   ]

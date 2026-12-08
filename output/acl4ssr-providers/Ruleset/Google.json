@@ -3,35 +3,35 @@
   "rules": [
     {
       "domain_keyword": [
-        "gmail",
-        "google"
+        "google",
+        "gmail"
       ],
       "domain_suffix": [
+        "gvt1.com",
         "gstatic.com",
         "yt.be",
+        "youtube-nocookie.com",
+        "1e100.net",
         "googleapis.com",
-        "ytimg.com",
-        "googleapis.cn",
-        "xn--ngstr-lra8j.com",
-        "gvt3.com",
+        "gvt0.com",
+        "gvt2.com",
         "2mdn.net",
         "ggpht.com",
-        "app-measurement.net",
-        "g.co",
-        "1e100.net",
-        "youtube-nocookie.com",
-        "c.gle",
-        "gstatic.cn",
-        "goo.gl",
         "youtube.com",
-        "gvt2.com",
-        "gvt0.com",
+        "c.gle",
+        "app-measurement.net",
+        "ytimg.com",
+        "g.co",
+        "goo.gl",
+        "gstatic.cn",
         "youtu.be",
-        "gvt1.com"
+        "xn--ngstr-lra8j.com",
+        "gvt3.com",
+        "googleapis.cn"
       ],
       "ip_cidr": [
-        "173.194.0.0/16",
-        "74.125.0.0/16"
+        "74.125.0.0/16",
+        "173.194.0.0/16"
       ]
     }
   ]
