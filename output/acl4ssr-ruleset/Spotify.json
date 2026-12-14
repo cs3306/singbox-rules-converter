@@ -3,13 +3,13 @@
   "rules": [
     {
       "domain_keyword": [
-        "-spotify-",
-        "spotify.com"
+        "spotify.com",
+        "-spotify-"
       ],
       "domain_suffix": [
         "scdn.co",
-        "spotifycdn.com",
         "spotify.com",
+        "spotifycdn.com",
         "spotifycdn.net",
         "pscdn.co",
         "spoti.fi"
