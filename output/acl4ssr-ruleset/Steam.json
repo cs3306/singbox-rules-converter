@@ -3,25 +3,25 @@
   "rules": [
     {
       "domain": [
+        "steamuserimages-a.akamaihd.net",
+        "steamcommunity-a.akamaihd.net",
         "steamstore-a.akamaihd.net",
-        "steampipe.akamaized.net",
         "steambroadcast.akamaized.net",
         "steamusercontent-a.akamaihd.net",
-        "steamcommunity-a.akamaihd.net",
-        "steamuserimages-a.akamaihd.net"
+        "steampipe.akamaized.net"
       ],
       "domain_suffix": [
-        "underlords.com",
-        "fanatical.com",
         "steamcommunity.com",
-        "steamgames.com",
-        "steampowered.com",
         "valvesoftware.com",
-        "steamstatic.com",
         "steam-chat.com",
-        "humblebundle.com",
+        "steampowered.com",
+        "steamgames.com",
+        "fanatical.com",
+        "steamstat.us",
+        "steamstatic.com",
+        "underlords.com",
         "playartifact.com",
-        "steamstat.us"
+        "humblebundle.com"
       ]
     }
   ]
