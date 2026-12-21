@@ -3,47 +3,47 @@
   "rules": [
     {
       "domain": [
-        "www.asusrouter.com",
-        "instant.arubanetworks.com",
         "router.asus.com",
-        "setmeup.arubanetworks.com"
+        "instant.arubanetworks.com",
+        "setmeup.arubanetworks.com",
+        "www.asusrouter.com"
       ],
       "domain_suffix": [
-        "my.router",
-        "acl4.ssr",
+        "internal",
+        "ip6-localhost",
         "leike.cc",
-        "p.to",
-        "tendawifi.com",
+        "phicomm.me",
+        "lan",
+        "acl4.ssr",
+        "my.router",
+        "miwifi.com",
+        "zte.home",
         "peiluyou.com",
         "tplogin.cn",
-        "ip6-loopback",
-        "ip6-localhost",
-        "miwifi.com",
-        "localhost",
+        "router.ctc",
         "local",
         "routerlogin.com",
-        "zte.home",
+        "localhost",
         "hiwifi.com",
-        "router.ctc",
-        "internal",
-        "phicomm.me",
+        "p.to",
         "wifi.cmcc",
-        "lan"
+        "tendawifi.com",
+        "ip6-loopback"
       ],
       "ip_cidr": [
-        "fd00::/8",
-        "169.254.0.0/16",
-        "192.168.0.0/16",
-        "198.18.0.0/16",
-        "224.0.0.0/4",
-        "127.0.0.0/8",
-        "::1/128",
-        "10.0.0.0/8",
-        "172.16.0.0/12",
         "fc00::/7",
-        "100.64.0.0/10",
+        "169.254.0.0/16",
+        "127.0.0.0/8",
+        "172.16.0.0/12",
+        "192.168.0.0/16",
+        "fd00::/8",
+        "0.0.0.0/8",
+        "10.0.0.0/8",
+        "224.0.0.0/4",
+        "::1/128",
         "fe80::/10",
-        "0.0.0.0/8"
+        "100.64.0.0/10",
+        "198.18.0.0/16"
       ]
     }
   ]
