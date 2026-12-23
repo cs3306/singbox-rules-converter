@@ -3,31 +3,31 @@
   "rules": [
     {
       "domain_suffix": [
-        "reddit.com",
-        "vercel.com",
-        "maven.org",
-        "sourcegraph.com",
-        "redhat.com",
-        "spring.net",
-        "gitlab.com",
-        "elastic.co",
         "mvnrepository.com",
+        "sourcegraph.com",
         "spring.io",
-        "stackoverflow.com",
-        "figma.com",
-        "docker.io",
-        "jitpack.io",
-        "elastic.com",
+        "gitlab.com",
         "gcr.io",
-        "npmjs.com",
         "docker.com",
-        "medium.com",
-        "neon.com",
+        "spring.net",
         "gitlab.io",
+        "jitpack.io",
+        "medium.com",
+        "npmjs.com",
+        "docker.io",
+        "apache.org",
+        "elastic.com",
+        "maven.org",
+        "stackoverflow.com",
         "linear.app",
         "sonatype.org",
+        "elastic.co",
         "quay.io",
-        "apache.org"
+        "figma.com",
+        "neon.com",
+        "vercel.com",
+        "redhat.com",
+        "reddit.com"
       ]
     }
   ]
