@@ -3,46 +3,46 @@
   "rules": [
     {
       "domain": [
-        "chat.openai.com.cdn.cloudflare.net",
         "static.cloudflareinsights.com",
+        "production-openaicom-storage.azureedge.net",
         "openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net",
-        "openaicomproductionae4b.blob.core.windows.net",
-        "browser-intake-datadoghq.com",
         "openai-api.arkoselabs.com",
-        "production-openaicom-storage.azureedge.net"
+        "openaicomproductionae4b.blob.core.windows.net",
+        "chat.openai.com.cdn.cloudflare.net",
+        "browser-intake-datadoghq.com"
       ],
       "domain_keyword": [
         "openai"
       ],
       "domain_suffix": [
-        "intercom.io",
-        "client-api.arkoselabs.com",
-        "auth0.com",
         "events.statsigapi.net",
         "openai.com",
-        "chatgpt.livekit.cloud",
+        "identrust.com",
         "oaistatic.com",
-        "featuregates.org",
+        "turn.livekit.cloud",
         "stripe.com",
-        "api.statsig.com",
-        "openaiapi-site.azureedge.net",
+        "segment.io",
+        "chatgpt.com",
+        "intercom.io",
+        "oaiusercontent.com",
+        "algolia.net",
+        "ai.com",
+        "observeit.net",
+        "chatgpt.livekit.cloud",
+        "intercomcdn.com",
+        "openaicom.imgix.net",
+        "sentry.io",
         "host.livekit.cloud",
         "launchdarkly.com",
-        "identrust.com",
-        "chatgpt.com",
-        "openaicom.imgix.net",
-        "segment.io",
-        "sentry.io",
-        "ai.com",
-        "algolia.net",
-        "intercomcdn.com",
-        "oaiusercontent.com",
-        "observeit.net",
-        "turn.livekit.cloud"
+        "featuregates.org",
+        "auth0.com",
+        "client-api.arkoselabs.com",
+        "api.statsig.com",
+        "openaiapi-site.azureedge.net"
       ],
       "ip_cidr": [
-        "64.23.132.171/32",
-        "24.199.123.28/32"
+        "24.199.123.28/32",
+        "64.23.132.171/32"
       ]
     }
   ]
