@@ -3,44 +3,44 @@
   "rules": [
     {
       "domain": [
-        "cc-ext-prod-pkgs.s3.amazonaws.com",
-        "adbemdigitalmediarebootprod2.112.2o7.net"
+        "adbemdigitalmediarebootprod2.112.2o7.net",
+        "cc-ext-prod-pkgs.s3.amazonaws.com"
       ],
       "domain_keyword": [
         "adobe"
       ],
       "domain_suffix": [
-        "macromedia.com",
-        "behance.net",
-        "creativecloud.com",
-        "echocdn.com",
-        "geotrust.com",
-        "ctldl.windowsupdate.com",
-        "omniture.com",
-        "echosign.com",
-        "globalsign.com",
-        "omtrdc.net",
-        "photoshop.com",
-        "typekit.com",
-        "bam.nr-data.net",
-        "acrobat.com",
-        "thawte.com",
-        "ftcdn.net",
-        "godaddy.com",
-        "demandbase.com",
         "symantec.com",
-        "omniroot.com",
-        "worldsecuresystems.com",
-        "symcd.com",
-        "demdex.net",
-        "digicert.com",
-        "edgefonts.net",
-        "symcb.com",
         "businesscatalyst.com",
-        "verisign.com",
+        "symcd.com",
+        "macromedia.com",
+        "digicert.com",
+        "demandbase.com",
+        "worldsecuresystems.com",
+        "godaddy.com",
         "typekit.net",
+        "echocdn.com",
+        "thawte.com",
+        "demdex.net",
+        "omniroot.com",
+        "globalsign.com",
+        "echosign.com",
+        "geotrust.com",
+        "creativecloud.com",
+        "adbecrsl.com",
+        "photoshop.com",
         "newrelic.com",
-        "adbecrsl.com"
+        "verisign.com",
+        "edgefonts.net",
+        "typekit.com",
+        "ctldl.windowsupdate.com",
+        "acrobat.com",
+        "bam.nr-data.net",
+        "omtrdc.net",
+        "symcb.com",
+        "behance.net",
+        "ftcdn.net",
+        "omniture.com"
       ]
     }
   ]
