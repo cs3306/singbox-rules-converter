@@ -3,46 +3,46 @@
   "rules": [
     {
       "domain": [
-        "browser-intake-datadoghq.com",
-        "openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net",
-        "production-openaicom-storage.azureedge.net",
-        "static.cloudflareinsights.com",
+        "openaicomproductionae4b.blob.core.windows.net",
         "openai-api.arkoselabs.com",
         "chat.openai.com.cdn.cloudflare.net",
-        "openaicomproductionae4b.blob.core.windows.net"
+        "browser-intake-datadoghq.com",
+        "production-openaicom-storage.azureedge.net",
+        "static.cloudflareinsights.com",
+        "openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net"
       ],
       "domain_keyword": [
         "openai"
       ],
       "domain_suffix": [
-        "algolia.net",
-        "oaistatic.com",
-        "chatgpt.livekit.cloud",
-        "featuregates.org",
-        "host.livekit.cloud",
-        "auth0.com",
-        "identrust.com",
-        "intercom.io",
-        "openai.com",
-        "client-api.arkoselabs.com",
-        "events.statsigapi.net",
-        "api.statsig.com",
-        "stripe.com",
         "openaicom.imgix.net",
-        "openaiapi-site.azureedge.net",
+        "events.statsigapi.net",
+        "chatgpt.livekit.cloud",
+        "openai.com",
+        "chatgpt.com",
+        "api.statsig.com",
+        "observeit.net",
+        "turn.livekit.cloud",
+        "oaistatic.com",
+        "algolia.net",
+        "segment.io",
+        "auth0.com",
+        "stripe.com",
+        "host.livekit.cloud",
+        "oaiusercontent.com",
+        "featuregates.org",
+        "identrust.com",
+        "client-api.arkoselabs.com",
         "launchdarkly.com",
         "ai.com",
-        "intercomcdn.com",
-        "chatgpt.com",
-        "turn.livekit.cloud",
         "sentry.io",
-        "observeit.net",
-        "oaiusercontent.com",
-        "segment.io"
+        "intercom.io",
+        "intercomcdn.com",
+        "openaiapi-site.azureedge.net"
       ],
       "ip_cidr": [
-        "64.23.132.171/32",
-        "24.199.123.28/32"
+        "24.199.123.28/32",
+        "64.23.132.171/32"
       ]
     }
   ]
