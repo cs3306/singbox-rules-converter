@@ -3,37 +3,37 @@
   "rules": [
     {
       "domain_keyword": [
-        "qiyi",
-        "aliyun",
+        "beplay",
         "baidu",
+        "qiyi",
+        "hnagroup",
+        "weibo",
+        "stripe",
+        ".tmall.com",
         "bilibili",
         "taobao",
-        "alicdn",
-        "hnagroup",
         "officecdn",
-        "stripe",
-        "weibo",
-        ".tmall.com",
-        "beplay",
-        "alipay"
+        "alipay",
+        "alicdn",
+        "aliyun"
       ]
     },
     {
       "process_name": [
-        "Thunder",
         "com.bilibili.comic",
-        "com.qiyi.video",
-        "com.bilibili.app.in",
         "com.bilibili.comic.intl",
+        "com.bilibili.app.in",
+        "Thunder",
+        "com.qiyi.video",
         "tv.danmaku.bili",
-        "Thunder.exe",
-        "小米云服务.exe",
-        "com.bilibili.app.blue",
         "com.taobao.taobao",
+        "Thunder.exe",
         "com.xiaomi.mibrain.speech",
+        "com.bilibili.app.blue",
+        "com.jjwxc.reader",
         "tv.danmaku.bilibilihd",
-        "com.zhiliaoapp.musically",
-        "com.jjwxc.reader"
+        "小米云服务.exe",
+        "com.zhiliaoapp.musically"
       ]
     }
   ]
