@@ -3,45 +3,45 @@
   "rules": [
     {
       "domain_keyword": [
-        "smp-device",
-        "icloud.com.akadns.net",
+        "apple.com.edgekey.net",
+        "apple-support.akadns.net",
         "buy.itunes.apple.com",
         "testflight",
-        "apple.com.edgekey.net",
         "apple.com.akadns.net",
-        "apple-support.akadns.net"
+        "icloud.com.akadns.net",
+        "smp-device"
       ],
       "ip_cidr": [
-        "2620:149::/32",
-        "2403:300::/32",
-        "2a01:b740::/32",
+        "139.178.128.0/18",
         "205.180.175.0/24",
+        "144.178.0.0/19",
+        "17.0.0.0/8",
+        "192.35.50.0/24",
+        "2620:149::/32",
+        "198.183.17.0/24",
+        "2403:300::/32",
+        "144.178.36.0/22",
         "144.178.48.0/20",
         "65.199.22.0/23",
-        "144.178.36.0/22",
-        "198.183.17.0/24",
-        "17.0.0.0/8",
         "63.92.224.0/19",
-        "192.35.50.0/24",
-        "144.178.0.0/19",
-        "139.178.128.0/18"
+        "2a01:b740::/32"
       ]
     },
     {
       "process_name": [
-        "netbiosd",
-        "trustd",
-        "mapspushd",
-        "com.apple.Maps",
+        "CoreLocationAgent",
+        "com.apple.geod",
         "findmydevice-user-agent",
+        "trustd",
         "TV",
         "Music",
-        "com.apple.geod",
+        "mapspushd",
         "LookupViewService",
+        "apsd",
         "fmfd",
         "WeatherWidget",
-        "CoreLocationAgent",
-        "apsd"
+        "netbiosd",
+        "com.apple.Maps"
       ]
     }
   ]
