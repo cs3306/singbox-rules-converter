@@ -3,57 +3,57 @@
   "rules": [
     {
       "domain": [
-        "api.imem.app",
-        "api.swiftgram.app"
+        "api.swiftgram.app",
+        "api.imem.app"
       ],
       "domain_keyword": [
         "nicegram"
       ],
       "domain_suffix": [
-        "t.me",
-        "telega.one",
-        "mbrx.app",
-        "telegram.dog",
-        "tdesktop.com",
-        "comments.app",
-        "tg.dev",
-        "telesco.pe",
-        "graph.org",
-        "legra.ph",
-        "cdn-telegram.org",
-        "quiz.directory",
-        "telegram-cdn.org",
-        "telegram.space",
-        "telegram.me",
-        "stel.com",
-        "contest.com",
-        "telegramdownload.com",
-        "usercontent.dev",
         "telegram.org",
+        "contest.com",
+        "usercontent.dev",
+        "mbrx.app",
+        "cdn-telegram.org",
+        "telegramdownload.com",
+        "telegram.dog",
+        "graph.org",
+        "stel.com",
+        "quiz.directory",
+        "telegram.me",
+        "telegram-cdn.org",
         "tx.me",
-        "telegra.ph"
+        "telegram.space",
+        "tdesktop.com",
+        "telegra.ph",
+        "legra.ph",
+        "telesco.pe",
+        "comments.app",
+        "t.me",
+        "tg.dev",
+        "telega.one"
       ],
       "ip_cidr": [
         "2a0a:f280::/29",
         "139.59.210.98/32",
-        "2001:b28:f23f::/48",
         "2001:b28:f23c::/47",
         "109.239.140.0/24",
+        "149.154.160.0/20",
         "196.55.216.167/32",
-        "2001:67c:4e8::/48",
         "5.28.192.0/18",
         "91.108.0.0/16",
-        "149.154.160.0/20"
+        "2001:b28:f23f::/48",
+        "2001:67c:4e8::/48"
       ]
     },
     {
       "process_name": [
-        "tw.nekomimi.nekogram",
+        "Telegram.exe",
         "org.telegram.messenger",
         "xyz.nextalone.nagram",
-        "Telegram.exe",
+        "telegram-desktop",
         "nekox.messenger",
-        "telegram-desktop"
+        "tw.nekomimi.nekogram"
       ]
     }
   ]
